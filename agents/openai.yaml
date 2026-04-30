@@ -1,0 +1,4 @@
+interface:
+  display_name: "周报生成"
+  short_description: "用 AI 基于 git patch 证据生成详细周报"
+  default_prompt: "Use $weekly-report to collect this week's non-merge git patch evidence, then write an AI-synthesized detailed Markdown weekly report."
