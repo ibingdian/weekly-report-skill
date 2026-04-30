@@ -12,7 +12,7 @@
 - Claude Code：可把整个 `weekly-report` 目录复制到 Claude Code 的 skills 目录，再用对应的 skill 触发方式使用。
 - Lingma：可把整个 `weekly-report` 目录复制到 Lingma 的 skills 目录，再用对应的 skill 触发方式使用。
 
-`agents/openai.yaml` 主要是 Codex/OpenAI 侧的展示元数据，迁移到 Claude Code 或 Lingma 时，真正关键的是 `SKILL.md` 和 `scripts` 目录。
+这个skill是用Codex生成的。`agents/openai.yaml` 主要是 Codex/OpenAI 侧的展示元数据，迁移到 Claude Code 或 Lingma 时，真正关键的是 `SKILL.md` 和 `scripts` 目录。
 
 ## 使用提示词示例
 
@@ -20,14 +20,4 @@
 用 $weekly-report 生成这个项目本周周报
 ```
 
-```text
-用 weekly-report 生成当前仓库本周周报
-```
 
-```text
-请按 weekly-report skill 的流程，根据当前项目本周 git 提交生成 Markdown 周报
-```
-
-```text
-请读取 weekly-report 这个 skill，统计当前 git 用户本周提交，并生成详细周报
-```
